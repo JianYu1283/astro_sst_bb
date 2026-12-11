@@ -1,0 +1,118 @@
+{
+  "noise": [
+    {
+      "wsigma": 0.1,
+      "thr": 4.01,
+      "p0": 2.030917620904739e-12,
+      "struct_C_sst": 1.0,
+      "struct_P_sst": 0.34,
+      "struct_C_bb": 1.0,
+      "struct_P_bb": 0.14,
+      "level_C_sst": 0.47,
+      "level_C_bb": 0.6
+    },
+    {
+      "wsigma": 0.3,
+      "thr": 3.21,
+      "p0": 2.030917620904739e-12,
+      "struct_C_sst": 1.0,
+      "struct_P_sst": 0.39,
+      "struct_C_bb": 0.91,
+      "struct_P_bb": 0.13,
+      "level_C_sst": 0.45,
+      "level_C_bb": 0.55
+    },
+    {
+      "wsigma": 0.5,
+      "thr": 2.4,
+      "p0": 1e-12,
+      "struct_C_sst": 1.0,
+      "struct_P_sst": 0.35,
+      "struct_C_bb": 0.64,
+      "struct_P_bb": 0.15,
+      "level_C_sst": 0.55,
+      "level_C_bb": 0.58
+    }
+  ],
+  "gap": [
+    {
+      "L": 10,
+      "gap_frac": 0.33,
+      "thr": 3.01,
+      "C_sst": 1.0,
+      "P_sst": 0.41,
+      "C_bb": 0.91,
+      "P_bb": 0.13
+    },
+    {
+      "L": 15,
+      "gap_frac": 0.5,
+      "thr": 3.41,
+      "C_sst": 1.0,
+      "P_sst": 0.36,
+      "C_bb": 0.89,
+      "P_bb": 0.13
+    },
+    {
+      "L": 20,
+      "gap_frac": 0.67,
+      "thr": 3.21,
+      "C_sst": 1.0,
+      "P_sst": 0.36,
+      "C_bb": 0.91,
+      "P_bb": 0.13
+    }
+  ],
+  "tol": [
+    {
+      "tol": 30,
+      "C_sst": 1.0,
+      "P_sst": 0.32,
+      "N_sst": 5.13,
+      "C_bb": 0.93,
+      "P_bb": 0.08,
+      "N_bb": 30.11
+    },
+    {
+      "tol": 50,
+      "C_sst": 1.0,
+      "P_sst": 0.4,
+      "N_sst": 5.13,
+      "C_bb": 1.0,
+      "P_bb": 0.14,
+      "N_bb": 30.11
+    },
+    {
+      "tol": 80,
+      "C_sst": 1.0,
+      "P_sst": 0.49,
+      "N_sst": 5.13,
+      "C_bb": 1.0,
+      "P_bb": 0.25,
+      "N_bb": 30.11
+    }
+  ],
+  "t0": [
+    {
+      "t0_frac": 0.35,
+      "C_sst": 1.0,
+      "P_sst": 0.32,
+      "C_bb": 0.89,
+      "P_bb": 0.18
+    },
+    {
+      "t0_frac": 0.5,
+      "C_sst": 1.0,
+      "P_sst": 0.39,
+      "C_bb": 0.84,
+      "P_bb": 0.13
+    },
+    {
+      "t0_frac": 0.65,
+      "C_sst": 1.0,
+      "P_sst": 0.41,
+      "C_bb": 0.9,
+      "P_bb": 0.11
+    }
+  ]
+}

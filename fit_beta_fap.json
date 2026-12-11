@@ -1,0 +1,34 @@
+[
+  {
+    "source": "PG 1553+113",
+    "beta": 0.7,
+    "thr": 2.61,
+    "Smax": 2.74,
+    "FAP": 0.26,
+    "n_peaks": 1
+  },
+  {
+    "source": "OJ 287",
+    "beta": 0.43,
+    "thr": 2.2,
+    "Smax": 4.37,
+    "FAP": 0.0,
+    "n_peaks": 2
+  },
+  {
+    "source": "3C 454.3",
+    "beta": 1.51,
+    "thr": 6.81,
+    "Smax": 5.68,
+    "FAP": 0.59,
+    "n_peaks": 0
+  },
+  {
+    "source": "CTA 102",
+    "beta": 1.71,
+    "thr": 6.41,
+    "Smax": 9.95,
+    "FAP": 0.143,
+    "n_peaks": 2
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "flare_bb_mean": 2.9,
+  "qpo_bb_mean": 56.06,
+  "flare_sst_mean": 2.62,
+  "qpo_sst_mean": 3.0,
+  "flare_bb_std": 1.14,
+  "qpo_bb_std": 3.36,
+  "auc_bb": 1.0,
+  "auc_sst": 0.558,
+  "thr": 3.41,
+  "p0": 3.455107294592218e-11
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "source": "PG 1553+113",
+    "per_W": [
+      {
+        "W": 30,
+        "thr": 2.81,
+        "Smax": 2.74,
+        "FAP": 0.46,
+        "n_peaks": 0
+      },
+      {
+        "W": 60,
+        "thr": 2.4,
+        "Smax": 2.65,
+        "FAP": 0.22,
+        "n_peaks": 5
+      },
+      {
+        "W": 100,
+        "thr": 2.0,
+        "Smax": 1.33,
+        "FAP": 0.835,
+        "n_peaks": 0
+      }
+    ],
+    "min_FAP": 0.22,
+    "bonferroni_FAP": 0.66
+  },
+  {
+    "source": "OJ 287",
+    "per_W": [
+      {
+        "W": 30,
+        "thr": 3.21,
+        "Smax": 4.37,
+        "FAP": 0.105,
+        "n_peaks": 2
+      },
+      {
+        "W": 60,
+        "thr": 2.2,
+        "Smax": 4.13,
+        "FAP": 0.035,
+        "n_peaks": 1
+      },
+      {
+        "W": 100,
+        "thr": 1.8,
+        "Smax": 1.18,
+        "FAP": 0.97,
+        "n_peaks": 0
+      }
+    ],
+    "min_FAP": 0.035,
+    "bonferroni_FAP": 0.105
+  },
+  {
+    "source": "3C 454.3",
+    "per_W": [
+      {
+        "W": 30,
+        "thr": 6.21,
+        "Smax": 5.68,
+        "FAP": 0.595,
+        "n_peaks": 0
+      },
+      {
+        "W": 60,
+        "thr": 4.81,
+        "Smax": 3.26,
+        "FAP": 0.775,
+        "n_peaks": 0
+      },
+      {
+        "W": 100,
+        "thr": 4.01,
+        "Smax": 2.65,
+        "FAP": 0.72,
+        "n_peaks": 0
+      }
+    ],
+    "min_FAP": 0.595,
+    "bonferroni_FAP": 1.0
+  },
+  {
+    "source": "CTA 102",
+    "per_W": [
+      {
+        "W": 30,
+        "thr": 5.61,
+        "Smax": 9.95,
+        "FAP": 0.085,
+        "n_peaks": 2
+      },
+      {
+        "W": 60,
+        "thr": 4.61,
+        "Smax": 6.31,
+        "FAP": 0.24,
+        "n_peaks": 1
+      },
+      {
+        "W": 100,
+        "thr": 3.21,
+        "Smax": 3.97,
+        "FAP": 0.375,
+        "n_peaks": 1
+      }
+    ],
+    "min_FAP": 0.085,
+    "bonferroni_FAP": 0.255
+  }
+]

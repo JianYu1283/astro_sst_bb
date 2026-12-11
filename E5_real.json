@@ -1,0 +1,178 @@
+[
+  {
+    "source": "PG 1553+113",
+    "mode": "structural",
+    "A": 0.5,
+    "sst_completeness": 0.015,
+    "sst_precision": 0.014778325123152709,
+    "sst_n_detections": 1.015,
+    "bb_completeness": 0.35,
+    "bb_precision": 0.35,
+    "bb_n_detections": 1.0
+  },
+  {
+    "source": "PG 1553+113",
+    "mode": "structural",
+    "A": 1.0,
+    "sst_completeness": 0.11,
+    "sst_precision": 0.11894273127753303,
+    "sst_n_detections": 1.135,
+    "bb_completeness": 0.345,
+    "bb_precision": 0.345,
+    "bb_n_detections": 1.0
+  },
+  {
+    "source": "PG 1553+113",
+    "mode": "structural",
+    "A": 2.0,
+    "sst_completeness": 0.235,
+    "sst_precision": 0.2196078431372549,
+    "sst_n_detections": 1.275,
+    "bb_completeness": 0.335,
+    "bb_precision": 0.335,
+    "bb_n_detections": 1.0
+  },
+  {
+    "source": "PG 1553+113",
+    "mode": "structural",
+    "A": 4.0,
+    "sst_completeness": 0.88,
+    "sst_precision": 0.5549242424242424,
+    "sst_n_detections": 2.64,
+    "bb_completeness": 0.565,
+    "bb_precision": 0.437609841827768,
+    "bb_n_detections": 2.845
+  },
+  {
+    "source": "OJ 287",
+    "mode": "structural",
+    "A": 0.5,
+    "sst_completeness": 0.095,
+    "sst_precision": 0.045346062052505964,
+    "sst_n_detections": 2.095,
+    "bb_completeness": 0.43,
+    "bb_precision": 0.43,
+    "bb_n_detections": 1.0
+  },
+  {
+    "source": "OJ 287",
+    "mode": "structural",
+    "A": 1.0,
+    "sst_completeness": 0.16,
+    "sst_precision": 0.07834101382488479,
+    "sst_n_detections": 2.17,
+    "bb_completeness": 0.375,
+    "bb_precision": 0.375,
+    "bb_n_detections": 1.0
+  },
+  {
+    "source": "OJ 287",
+    "mode": "structural",
+    "A": 2.0,
+    "sst_completeness": 0.385,
+    "sst_precision": 0.23076923076923078,
+    "sst_n_detections": 2.6,
+    "bb_completeness": 0.37,
+    "bb_precision": 0.37,
+    "bb_n_detections": 1.0
+  },
+  {
+    "source": "OJ 287",
+    "mode": "structural",
+    "A": 4.0,
+    "sst_completeness": 0.905,
+    "sst_precision": 0.4523809523809524,
+    "sst_n_detections": 3.99,
+    "bb_completeness": 0.895,
+    "bb_precision": 0.716323296354992,
+    "bb_n_detections": 3.155
+  },
+  {
+    "source": "3C 454.3",
+    "mode": "level",
+    "A": 0.5,
+    "sst_completeness": 0.0,
+    "sst_precision": 0.0,
+    "sst_n_detections": 1.0,
+    "bb_completeness": 0.355,
+    "bb_precision": 0.08875,
+    "bb_n_detections": 4.0
+  },
+  {
+    "source": "3C 454.3",
+    "mode": "level",
+    "A": 1.0,
+    "sst_completeness": 0.18,
+    "sst_precision": 0.18032786885245902,
+    "sst_n_detections": 1.22,
+    "bb_completeness": 0.01,
+    "bb_precision": 0.0028368794326241137,
+    "bb_n_detections": 3.525
+  },
+  {
+    "source": "3C 454.3",
+    "mode": "level",
+    "A": 2.0,
+    "sst_completeness": 0.63,
+    "sst_precision": 0.20685959271168275,
+    "sst_n_detections": 4.665,
+    "bb_completeness": 0.76,
+    "bb_precision": 0.189873417721519,
+    "bb_n_detections": 4.345
+  },
+  {
+    "source": "3C 454.3",
+    "mode": "level",
+    "A": 4.0,
+    "sst_completeness": 1.0,
+    "sst_precision": 0.4795258620689655,
+    "sst_n_detections": 4.64,
+    "bb_completeness": 1.0,
+    "bb_precision": 0.22608695652173913,
+    "bb_n_detections": 4.6
+  },
+  {
+    "source": "CTA 102",
+    "mode": "level",
+    "A": 0.5,
+    "sst_completeness": 0.57,
+    "sst_precision": 0.1865605658709107,
+    "sst_n_detections": 5.655,
+    "bb_completeness": 0.73,
+    "bb_precision": 0.1825,
+    "bb_n_detections": 4.0
+  },
+  {
+    "source": "CTA 102",
+    "mode": "level",
+    "A": 1.0,
+    "sst_completeness": 0.68,
+    "sst_precision": 0.16818399616674654,
+    "sst_n_detections": 10.435,
+    "bb_completeness": 0.56,
+    "bb_precision": 0.14,
+    "bb_n_detections": 4.0
+  },
+  {
+    "source": "CTA 102",
+    "mode": "level",
+    "A": 2.0,
+    "sst_completeness": 0.865,
+    "sst_precision": 0.20946278955150321,
+    "sst_n_detections": 10.145,
+    "bb_completeness": 0.55,
+    "bb_precision": 0.1510989010989011,
+    "bb_n_detections": 3.64
+  },
+  {
+    "source": "CTA 102",
+    "mode": "level",
+    "A": 4.0,
+    "sst_completeness": 1.0,
+    "sst_precision": 0.37719298245614036,
+    "sst_n_detections": 7.98,
+    "bb_completeness": 1.0,
+    "bb_precision": 0.2600896860986547,
+    "bb_n_detections": 4.46
+  }
+]
