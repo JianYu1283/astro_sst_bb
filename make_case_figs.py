@@ -1,7 +1,7 @@
 """
 make_case_figs.py -- case-study figures for the real-data injection-recovery.
 
-  fig4_cases.pdf : two representative cases at matched FAR and A=2
+  fig_cases.pdf : two representative cases at matched FAR and A=2
      top    : PG 1553+113 (structural carrier) -- injected QPO on/off
      bottom : 3C 454.3     (level carrier)      -- injected level step
 
@@ -102,9 +102,9 @@ def plot():
     axes[1, 0].set_xlabel("time bin")
     axes[1, 1].set_xlabel("time bin")
     fig.tight_layout()
-    fig.savefig("fig4_cases.pdf")
-    fig.savefig("fig4_cases.eps")
-    print("saved fig4_cases.pdf/.eps")
+    fig.savefig("fig_cases.pdf")
+    fig.savefig("fig_cases.eps")
+    print("saved fig_cases.pdf/.eps")
 
 
 if __name__ == "__main__":

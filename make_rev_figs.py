@@ -1,9 +1,9 @@
 """
 make_rev_figs.py -- publication figures for paper_sst_rev.tex
 
-  fig1_complementarity.pdf : demo realisation under red noise (level vs structural)
-  fig2_synthetic.pdf       : level-change completeness + structural-change precision
-  fig3_realdata.pdf        : real-data injection-recovery vs amplitude
+  fig_complementarity.pdf : demo realisation under red noise (level vs structural)
+  fig_synthetic.pdf       : level-change completeness + structural-change precision
+  fig_realdata.pdf        : real-data injection-recovery vs amplitude
 
 Author: Jian Yu
 """
@@ -106,12 +106,12 @@ def fig1_demo(seed=11, n=600, beta=1.0, wsigma=0.3):
     ax.set_ylabel("S(t)")
 
     fig.tight_layout()
-    fig.savefig("fig1_complementarity.pdf")
-    fig.savefig("fig1_complementarity.eps")
-    print("saved fig1_complementarity.pdf/.eps")
+    fig.savefig("fig_complementarity.pdf")
+    fig.savefig("fig_complementarity.eps")
+    print("saved fig_complementarity.pdf/.eps")
 
 
-def fig2_synthetic(n_trials=150):
+def fig_synthetic(n_trials=150):
     data = json.load(open("rednoise_results.json"))
     lv = data["E2_level"]
     fr = data["E3_frequency"]
@@ -152,12 +152,12 @@ def fig2_synthetic(n_trials=150):
     ax2.legend(frameon=False)
 
     fig.tight_layout()
-    fig.savefig("fig2_synthetic.pdf")
-    fig.savefig("fig2_synthetic.eps")
-    print("saved fig2_synthetic.pdf/.eps")
+    fig.savefig("fig_synthetic.pdf")
+    fig.savefig("fig_synthetic.eps")
+    print("saved fig_synthetic.pdf/.eps")
 
 
-def fig3_realdata(n_trials=200):
+def fig_realdata(n_trials=200):
     data = json.load(open("E5_real.json"))
     amps = sorted(set(r["A"] for r in data))
 
@@ -189,9 +189,9 @@ def fig3_realdata(n_trials=200):
     plot_carrier(ax2, level, "Level carriers (step)")
 
     fig.tight_layout()
-    fig.savefig("fig3_realdata.pdf")
-    fig.savefig("fig3_realdata.eps")
-    print("saved fig3_realdata.pdf/.eps")
+    fig.savefig("fig_realdata.pdf")
+    fig.savefig("fig_realdata.eps")
+    print("saved fig_realdata.pdf/.eps")
 
 
 if __name__ == "__main__":
@@ -200,6 +200,6 @@ if __name__ == "__main__":
     if "all" in which or "fig1" in which:
         fig1_demo()
     if "all" in which or "fig2" in which:
-        fig2_synthetic()
+        fig_synthetic()
     if "all" in which or "fig3" in which:
-        fig3_realdata()
+        fig_realdata()
