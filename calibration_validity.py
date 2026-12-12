@@ -86,9 +86,9 @@ def plot_validity(data):
             ax.set_ylabel("density")
 
     fig.tight_layout()
-    fig.savefig("calibration_validity.pdf")
-    fig.savefig("calibration_validity.eps")
-    print("saved calibration_validity.pdf/.eps")
+    fig.savefig("fig_calibration_validity.pdf")
+    fig.savefig("fig_calibration_validity.eps")
+    print("saved fig_calibration_validity.pdf/.eps")
 
 
 if __name__ == "__main__":
